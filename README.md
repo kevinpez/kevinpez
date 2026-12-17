@@ -12,13 +12,13 @@ switch port that needs a power cycle, before game time.
 
 ## Tools
 
-| Repo | What it does |
+| Tool | What it does |
 | --- | --- |
-| [netgear-sfp-poller](https://github.com/kevinpez/netgear-sfp-poller) | Audits fiber links on NETGEAR switches over SSH or serial |
-| [evt-camera-diag](https://github.com/kevinpez/evt-camera-diag) | Finds GigE Vision cameras and traces faults to the switch port |
-| [evt-camera-aimer](https://github.com/kevinpez/evt-camera-aimer) | Live aiming, focus and setting restore for multi-camera rigs |
-| [dataprobe-power-cli](https://github.com/kevinpez/dataprobe-power-cli) | Discovers and power-cycles a fleet of iBoot PDUs |
-| [iboot-controller](https://github.com/kevinpez/iboot-controller) | One-click remote power control, two protocol clients |
+| netgear-sfp-poller | Audits fiber links on NETGEAR switches over SSH or serial |
+| evt-camera-diag | Finds GigE Vision cameras and traces faults to the switch port |
+| evt-camera-aimer | Live aiming, focus and setting restore for multi-camera rigs |
+| dataprobe-power-cli | Discovers and power-cycles a fleet of iBoot PDUs |
+| iboot-controller | One-click remote power control, two protocol clients |
 | [mikrotik-cursor-mcp](https://github.com/kevinpez/mikrotik-cursor-mcp) | Lets AI coding tools manage MikroTik routers |
 
 Python · Linux · networking · PTP (IEEE 1588) · machine vision · fiber
