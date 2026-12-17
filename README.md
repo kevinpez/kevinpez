@@ -1,16 +1,16 @@
 # Kevin Pesenecker
 
-Field engineer in Colorado. I build the tools I wish I had on site: Python
-utilities that find the bad fiber link, the camera that dropped off, or the
-switch port that needs a power cycle, before game time.
+I'm a field engineer in Colorado. I install and repair camera systems,
+networks and fiber, and I write small tools that help with the work.
 
-20+ years of making hardware and software work in the field:
-- Hawk-Eye/Sony (KinaTrax): 100+ multi-camera installs across pro and
-  college venues; I write the field team's diagnostics tooling and SOPs
-- Co-founded a Colorado ISP: built the network to 4,500+ customers and
-  100+ tower sites (OSPF/BGP, MPLS, MikroTik, Cisco, Fortinet)
+- Now: motion capture cameras at ballparks and other venues, for KinaTrax /
+  Hawk-Eye Innovations (Sony Sports)
+- Before that: co-founded a rural Colorado internet provider and designed its
+  network (OSPF/BGP, MPLS, MikroTik, Cisco, Fortinet)
 
-## Tools
+More at [kevinpez.com](https://kevinpez.com).
+
+## Small tools I've written
 
 | Tool | What it does |
 | --- | --- |
